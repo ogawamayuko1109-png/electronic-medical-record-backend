@@ -1,0 +1,17 @@
+### 1. バイタル・観察記録の登録 ＆ アラート判定のテスト（警告が出るパターン）
+POST http://localhost:8080/api/overview/patients/1/vitals
+Content-Type: application/json
+
+{
+  "bpSystolic": 150,
+  "bodyTemp": 38.5
+}
+
+### 2. 正常値のパターン（警告が出ないか確認）
+POST http://localhost:8080/api/overview/patients/1/vitals
+Content-Type: application/json
+
+{
+  "bpSystolic": 120,
+  "bodyTemp": 36.5
+}
