@@ -1,6 +1,6 @@
 # Electronic Medical Record (Backend)
 
-看護記録・観察セット管理・バイタル/観察データ連携を扱う電子カルテWebアプリのバックエンドAPIです。
+看護記録・観察セット管理・バイタル/観察データ連携を扱う電子カルテWebアプリのバックエンドです。
 
 ## 使用技術
 - Java / Spring Boot
