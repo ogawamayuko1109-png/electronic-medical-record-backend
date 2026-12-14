@@ -3,14 +3,15 @@
 看護記録・観察セット管理・バイタル/観察データ連携を扱う電子カルテWebアプリのバックエンドAPIです。
 
 ## 使用技術
-- Java / Spring Boot (3.x)
+- Java / Spring Boot
 - MySQL
 - Gradle
 
 ## 主な機能・構成
-- バイタル記録・観察記録の登録／取得／一括処理（`vital` / `record`）
+- バイタル記録・観察記録の登録／取得／一括処理
 - 記録セット・表示設定の管理（`setting`）
 - 患者モックデータ（`src/main/resources/patients-mock.json`）
+- バイタルサインのドクターコールライン逸脱チェック機能
 
 ## 起動方法
 1. MySQLを起動し、データベースを用意します。
@@ -19,3 +20,7 @@
 
 ```bash
 ./gradlew bootRun
+```
+
+## 関連リポジトリ
+- Frontend: [https://github.com/ogawamayuko1109-png/electronic-medical-record-frontend]
