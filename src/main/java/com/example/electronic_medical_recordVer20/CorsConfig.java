@@ -14,7 +14,7 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**") // すべてのAPIエンドポイントに対して
-                        .allowedOrigins("https://electronic-medical-record-frontend-h8rp5pp1a-ogawa8.vercel.app") // 3000番からのアクセスを許可
+                        .allowedOrigins("https://electronic-medical-record-frontend-*.vercel.app") 
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
                         .allowCredentials(true);
