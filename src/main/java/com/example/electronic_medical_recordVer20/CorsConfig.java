@@ -16,8 +16,7 @@ public class CorsConfig {
                 registry.addMapping("/**") 
                         .allowedOriginPatterns("https://electronic-medical-record-frontend-*.vercel.app") 
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
-                        .allowedHeaders("*")
-                        .allowCredentials(true);
+                        .allowedHeaders("*");
             }
         };
     }
