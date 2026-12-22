@@ -1,73 +1,20 @@
-2026-12-17T07:39:06.093627655Z ==> Cloning from https://github.com/ogawamayuko1109-png/electronic-medical-record-backend
-2026-12-17T07:39:06.508154385Z ==> Checking out commit 70d945faf90cfea7d3060c96dd7b564a74148a66 in branch main
-2026-12-17T07:39:08.035389169Z #1 [internal] load build definition from Dockerfile
-2026-12-17T07:39:08.035395093Z #1 transferring dockerfile: 328B done
-2026-12-17T07:39:08.035396638Z #1 DONE 0.0s
-2026-12-17T07:39:08.03539802Z 
-2026-12-17T07:39:08.035400209Z #2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jdk-alpine
-2026-12-17T07:39:08.195143017Z #2 ...
-2026-12-17T07:39:08.195169011Z 
-2026-12-17T07:39:08.195174046Z #3 [auth] library/eclipse-temurin:pull render-prod/docker-mirror-repository/library/eclipse-temurin:pull token for us-west1-docker.pkg.dev
-2026-12-17T07:39:08.195176483Z #3 DONE 0.0s
-2026-12-17T07:39:08.343842429Z 
-2026-12-17T07:39:08.343860284Z #4 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre-alpine
-2026-12-17T07:39:08.380177494Z #4 DONE 0.5s
-2026-12-17T07:39:08.38018863Z 
-2026-12-17T07:39:08.380191089Z #2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jdk-alpine
-2026-12-17T07:39:08.491228987Z #2 DONE 0.5s
-2026-12-17T07:39:08.491249007Z 
-2026-12-17T07:39:08.491252955Z #5 [internal] load .dockerignore
-2026-12-17T07:39:08.491254436Z #5 transferring context: 2B done
-2026-12-17T07:39:08.491255807Z #5 DONE 0.0s
-2026-12-17T07:39:08.491257085Z 
-2026-12-17T07:39:08.491258478Z #6 [internal] load build context
-2026-12-17T07:39:08.4912598Z #6 DONE 0.0s
-2026-12-17T07:39:08.491261032Z 
-2026-12-17T07:39:08.491262878Z #7 [build 1/4] FROM docker.io/library/eclipse-temurin:21-jdk-alpine@sha256:c07bb82e004a166b5d3d63b84ad70e2e822f228505e2e0c0b8dfdc2890d22f13
-2026-12-17T07:39:08.491264335Z #7 resolve docker.io/library/eclipse-temurin:21-jdk-alpine@sha256:c07bb82e004a166b5d3d63b84ad70e2e822f228505e2e0c0b8dfdc2890d22f13 done
-2026-12-17T07:39:08.49126554Z #7 DONE 0.0s
-2026-12-17T07:39:08.49126671Z 
-2026-12-17T07:39:08.491268062Z #8 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre-alpine@sha256:5d7689f47d670aca766b9503a70bccc2d73b4eb9221ae8f714ae958313c4ce70
-2026-12-17T07:39:08.491269509Z #8 resolve docker.io/library/eclipse-temurin:21-jre-alpine@sha256:5d7689f47d670aca766b9503a70bccc2d73b4eb9221ae8f714ae958313c4ce70 done
-2026-12-17T07:39:08.491270731Z #8 DONE 0.0s
-2026-12-17T07:39:08.491271859Z 
-2026-12-17T07:39:08.491273156Z #9 importing cache manifest
-2026-12-17T07:39:08.491275683Z #9 inferred cache manifest type: application/vnd.oci.image.manifest.v1+json done
-2026-12-17T07:39:08.491276938Z #9 DONE 0.1s
-2026-12-17T07:39:08.662609416Z 
-2026-12-17T07:39:08.662633689Z #6 [internal] load build context
-2026-12-17T07:39:08.662636693Z #6 transferring context: 172.15kB done
-2026-12-17T07:39:08.662639228Z #6 DONE 0.0s
-2026-12-17T07:39:08.662641415Z 
-2026-12-17T07:39:08.662643609Z #10 [build 2/4] WORKDIR /app
-2026-12-17T07:39:08.812703796Z #10 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.1s done
-2026-12-17T07:39:08.962406539Z #10 extracting sha256:d553e9dc39faa28c406ca51894ba199ff6bb3b22473cd414e47916c577731a6c
-2026-12-17T07:39:09.413033415Z #10 extracting sha256:d553e9dc39faa28c406ca51894ba199ff6bb3b22473cd414e47916c577731a6c 0.4s done
-2026-12-17T07:39:10.991970791Z #10 extracting sha256:75a195ad86f155892445d5e36c8a99d93847124fca0566c0d9aea75302f83aa7
-2026-12-17T07:39:12.020449117Z #10 extracting sha256:75a195ad86f155892445d5e36c8a99d93847124fca0566c0d9aea75302f83aa7 1.2s done
-2026-12-17T07:39:12.020455571Z #10 DONE 3.5s
-2026-12-17T07:39:12.178610256Z 
-2026-12-17T07:39:12.178627804Z #10 [build 2/4] WORKDIR /app
-2026-12-17T07:39:12.178630109Z #10 extracting sha256:a1c77954bc52b873dae2ea65818333181fae687b04f4d446d641cce7af9ef1e0 done
-2026-12-17T07:39:12.178631693Z #10 extracting sha256:6a2083867428de48fb2704e6f6b06bc45bdf14616ca51f6e4126e97307644e77 done
-2026-12-17T07:39:12.178633062Z #10 extracting sha256:05d1faf03cb4d61869c4cc9ceeb343451ea4679eef66e0b1eb22655b97f4467c done
-2026-12-17T07:39:12.178634491Z #10 DONE 3.5s
-2026-12-17T07:39:12.178635675Z 
-2026-12-17T07:39:12.178637784Z #11 [build 3/4] COPY . .
-2026-12-17T07:39:12.178639158Z #11 DONE 0.0s
-2026-12-17T07:39:12.178640323Z 
-2026-12-17T07:39:12.178642204Z #12 [build 4/4] RUN chmod +x ./gradlew && ./gradlew bootJar -x test
-2026-12-17T07:39:12.178643449Z #12 0.134 Fetching distribution.
-2026-12-17T07:39:12.329255441Z #12 0.135 Downloading https://services.gradle.org/distributions/gradle-9.8.2-bin.zip
-2026-12-17T07:39:13.63286293Z #12 0.721 ..............10%..............20%...............30%..............40%...............50%..............60%...............70%..............80%...............90%..............100%
-2026-12-17T07:39:14.727947654Z #12 2.684 
-2026-12-17T07:39:14.977880561Z #12 2.684 Welcome to Gradle 9.8.2!
-2026-12-17T07:39:14.977896136Z #12 2.684 
-2026-12-17T07:39:14.977899652Z #12 2.684 Here are the highlights of this release:
-2026-12-17T07:39:14.97790232Z #12 2.684  - Java 27 support
-2026-12-17T07:39:14.977904814Z #12 2.684  - Maven mirror settings reuse
-2026-12-17T07:39:14.977906997Z #12 2.684  - Linked problem locations in build output
-2026-12-17T07:39:14.977909344Z #12 2.684 
-2026-12-17T07:39:14.977912164Z #12 2.684 For more details see https://docs.gradle.org/9.8.2/release-notes.html
-2026-12-17T07:39:14.977914515Z #12 2.684 
-2026-12-17T07:39:14.977916888Z #12 2.783 Starting a Gradle Daemon (subsequent builds will be faster)
+server:
+  port: ${PORT:8080}
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 30000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${SPRING_JPA_DDL_AUTO:validate}
+  sql:
+    init:
+      mode: never
