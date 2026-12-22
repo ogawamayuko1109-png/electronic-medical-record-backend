@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/patients")
@@ -36,5 +37,10 @@ public class OverviewSettingController {
         return overviewSettingRepository.findByPatientId(patientId)
                 .map(ResponseEntity::ok)
                 .orElseGet(() -> ResponseEntity.notFound().build());
+    }
+
+    @GetMapping({"/", "/health"})
+    public Map<String, String> health() {
+        return Map.of("status", "ok");
     }
 }
