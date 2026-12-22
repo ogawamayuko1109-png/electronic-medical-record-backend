@@ -14,7 +14,7 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**") 
-                        .allowedOriginPatterns("https://electronic-medical-record-frontend-*.vercel.app") 
+                        .allowedOriginPatterns("https://electronic-medical-record-frontend-*.vercel.app/patients/12345678") 
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
             }
